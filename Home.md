@@ -6,6 +6,20 @@
 
 [текст ссылки](https://ya.ru)
 
+| Заголовок 1 | Заголовок 2 | 
+| -- | -- | 
+| просто текст 1 | просто текст 2 | 
+
 ![текст при наведении будет вот этот](https://img.magnific.com/premium-vector/creative-elegant-abstract-minimalistic-logo-design-vector-any-brand-company_1253202-136667.jpg?semt=ais_hybrid&w=740)
 
 # Еще заголовок
+
+Маркированный список
+* один
+* два 
+* три
+
+Нумерованный
+1. два
+1. один
+1. три
